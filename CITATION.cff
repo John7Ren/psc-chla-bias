@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the archived software release."
+title: "Analysis code for phytoplankton size fractions and satellite chlorophyll-a bias"
+type: software
+authors:
+  - family-names: Ren
+    given-names: Jiongqiu
+    affiliation: "Institute for Marine and Antarctic Studies, University of Tasmania"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/John7Ren/psc-chla-bias"
+abstract: >-
+  This software compares satellite chlorophyll-a estimates with 7,459
+  near-surface measurements from high-performance liquid chromatography
+  (HPLC). It estimates phytoplankton size fractions from diagnostic pigments
+  and compares the probability of satellite underestimation when each
+  fraction falls below or exceeds the global mean at comparable chlorophyll-a
+  concentrations. The analysis covers the global ocean and eight regions.
+  The notebook and scripts generate Figures 1–3, Figure S1 and Tables S1–S3.
+  The two processed input datasets are required and are excluded from the
+  software archive.
+keywords:
+  - ocean color
+  - satellite chlorophyll-a
+  - phytoplankton size classes
+  - HPLC pigments
+  - remote sensing
