@@ -1,0 +1,30 @@
+# Observation files and locally generated outputs
+data/
+inputs/
+private/
+tiles/
+results/
+reference/
+rebuilt/
+*.nc
+*.nc4
+*.h5
+*.xlsx
+*.parquet
+*.zip
+*.tar
+*.tgz
+*.gz
+*.csv
+!metadata/sources.csv
+!metadata/processing_counts.csv
+!metadata/screening_by_source.csv
+
+# Local environment and notebook cache
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,18 @@
+name: paper02
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - jupyterlab
+  - ipykernel
+  - numpy=2.4
+  - pandas=3.0
+  - scipy=1.17
+  - matplotlib=3.10
+  - cartopy=0.25
+  - statsmodels=0.14
+  - lmfit=1.3
+  - threadpoolctl
+  - reportlab=4.4
+  - xarray
+  - netcdf4
