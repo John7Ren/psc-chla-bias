@@ -1,0 +1,16 @@
+Source_number,Source,Processing_label,First_year,Last_year,Input_records,Access_links,Notes
+1,"Valente et al. (2022), v3",valente_v3,1997,2021,82543,https://doi.org/10.1594/PANGAEA.941318,
+2,MAREDAT,maredat,1988,2008,40536,https://doi.org/10.1594/PANGAEA.793246,"Master spreadsheet in original data archive, not the gridded NetCDF product."
+3,"Kramer and Siegel (2021), v2",kramer_v2,2000,2018,4480,https://doi.org/10.1594/PANGAEA.938703,
+4,Xi et al. (2023),xi_2023,2009,2019,1975,https://doi.org/10.1594/PANGAEA.954738,"440 surface records passed the accessory pigment screen using individual diagnostic pigments. The total accessory pigment concentration was unavailable, so the ratio test was not evaluated."
+5,SeaBASS,seabass,1992,2026,35925,https://seabass.gsfc.nasa.gov/search/,
+6,NOMAD v2.a,nomad_v2,1991,2007,4420,https://seabass.gsfc.nasa.gov/wiki/NOMAD,
+7,IMOS BODBAW,imos,1985,2025,19746,https://portal.aodn.org.au/details/97b9fe73-ee44-437f-b2ae-5b8613f81042,
+8,AWI,awi,2005,2018,4177,https://doi.org/10.1594/PANGAEA.899043 | https://doi.org/10.1594/PANGAEA.898929 | https://doi.org/10.1594/PANGAEA.898920 | https://doi.org/10.1594/PANGAEA.898941 | https://doi.org/10.1594/PANGAEA.894860 | https://doi.org/10.1594/PANGAEA.911061 | https://doi.org/10.1594/PANGAEA.894872 | https://doi.org/10.1594/PANGAEA.905502 | https://doi.org/10.1594/PANGAEA.894874 | https://doi.org/10.1594/PANGAEA.871713 | https://doi.org/10.1594/PANGAEA.848583 | https://doi.org/10.1594/PANGAEA.848584 | https://doi.org/10.1594/PANGAEA.819070 | https://doi.org/10.1594/PANGAEA.848585 | https://doi.org/10.1594/PANGAEA.848588 | https://doi.org/10.1594/PANGAEA.848590 | https://doi.org/10.1594/PANGAEA.848586 | https://doi.org/10.1594/PANGAEA.873070 | https://doi.org/10.1594/PANGAEA.880235 | https://doi.org/10.1594/PANGAEA.848589 | https://doi.org/10.1594/PANGAEA.864786 | https://doi.org/10.1594/PANGAEA.954738,21 PANGAEA cruise datasets reconciled with Xi et al. (2023).
+9,AMT,amt,1995,2018,4737,https://www.bodc.ac.uk/resources/inventories/edmed/report/207/ | https://doi.org/10.5067/SeaBASS/AMT/DATA001 | https://doi.org/10.5281/zenodo.12527954,"Reconciled AMT records include overlapping compilations. See also Valente, MAREDAT, Kramer and Siegel, and Xi."
+10,BATS,bats,1988,2025,6357,https://doi.org/10.26008/1912/bco-dmo.893521.9,
+11,HOT,hot,1988,2024,3792,https://hahana.soest.hawaii.edu/FTP/hot/water/,
+12,BOUSSOLE,boussole,2001,2022,5855,https://boussole.imev-mer.fr/html/boussole_data/other_useful_files.php.html,
+13,GeP&CO,gepco,1999,2002,1539,https://www.obs-vlfr.fr/proof/ftpfree/gepco/data/d_hplc/,
+14,Tara,tara,2009,2014,976,https://doi.org/10.5067/SeaBASS/TARA_OCEANS_EXPEDITION/DATA001 | https://doi.org/10.5067/SeaBASS/TARA_MEDITERRANEAN/DATA001,
+15,RV Investigator IN2023_V06,in2023_v06,2023,2023,85,https://www.cmar.csiro.au/data/trawler/survey_details.cfm?survey=IN2023_V06,Voyage metadata only. These HPLC observations require separate access arrangements.

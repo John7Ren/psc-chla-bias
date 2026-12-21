@@ -1,0 +1,10 @@
+Processing step,Before,Retained,Unevaluated and retained at this step
+Select samples from the upper 10 m,175726,108883,
+Group surface samples by station,108883,102075,
+Exclude groups with inconsistent measurements,102075,100470,
+Require HPLC Chl-a,100470,45881,
+Apply Chl-a concentration limits (F_TC),45881,45699,
+Check accessory pigment availability (F_TA),45699,27652,
+Exclude pigment ratio outliers (F_Rat),27652,26384,500.0
+Require all seven diagnostic pigments,26384,19817,
+Restrict dates to GlobColour coverage,19817,17454,
